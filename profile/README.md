@@ -5,14 +5,19 @@
 
 **Automatiza tu negocio. Crece con confianza.**
 
-[![Sitio web](https://img.shields.io/badge/Sitio_web-ricardoteran.net-714B67?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.ricardoteran.net)
-[![FacilOdoo](https://img.shields.io/badge/FacilOdoo-facilodoo.com- purple?style=for-the-badge&logo=odoo&logoColor=white)](https://facilodoo.com)
-[![Email](https://img.shields.io/badge/Email-info@ricardoteran.net-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@ricardoteran.net)
-[![Ubicación](https://img.shields.io/badge/Ubicación-Venezuela-BC1142?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.ricardoteran.net)
-[![Odoo Partner](https://img.shields.io/badge/Odoo-Silver_Partner-714B67?style=for-the-badge&logo=odoo&logoColor=white)](https://www.odoo.com/es/partners)
+<p align="center">
+  <a href="https://www.ricardoteran.net"><img src="https://img.shields.io/badge/Sitio_web-ricardoteran.net-714B67?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Sitio web"/></a>
+  <a href="https://facilodoo.com"><img src="https://img.shields.io/badge/FacilOdoo-facilodoo.com-7C3AED?style=for-the-badge&logo=odoo&logoColor=white" alt="FacilOdoo"/></a>
+  <br/>
+  <a href="mailto:info@ricardoteran.net"><img src="https://img.shields.io/badge/Email-info@ricardoteran.net-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.ricardoteran.net"><img src="https://img.shields.io/badge/Ubicación-Venezuela-BC1142?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ubicación"/></a>
+  <a href="https://www.odoo.com/es/partners"><img src="https://img.shields.io/badge/Odoo-Silver_Partner-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Odoo Silver Partner"/></a>
+</p>
 
-![Profile views](https://komarev.com/ghpvc/?username=ricardorteran&label=Profile%20views&color=714B67&style=flat)
-![Profile views org](https://komarev.com/ghpvc/?username=RicardoTeranNet&label=Org%20views&color=0e75b6&style=flat)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ricardorteran&label=Profile%20views&color=714B67&style=flat" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=RicardoTeranNet&label=Org%20views&color=0e75b6&style=flat" alt="Org views"/>
+</p>
 
 </div>
 
@@ -141,16 +146,17 @@ El cliente se registra, conecta su VPS por SSH y FacilOdoo instala Docker + Trae
 
 ---
 
-## Redes — ricardoterans
+## Redes personales — ricardoteransanchez
 
 <p align="left">
+  <a href="https://github.com/ricardorteran" target="_blank"><img src="https://img.shields.io/badge/GitHub-ricardorteran-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub ricardorteran"/></a>
   <a href="https://github.com/RicardoTeranS" target="_blank"><img src="https://img.shields.io/badge/GitHub-RicardoTeranS-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub RicardoTeranS"/></a>
-  <a href="https://x.com/ricardoterans" target="_blank"><img src="https://img.shields.io/badge/X-ricardoterans-000000?style=for-the-badge&logo=x&logoColor=white" alt="X ricardoterans"/></a>
-  <a href="https://linkedin.com/in/ricardoterans" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-ricardoterans-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn ricardoterans"/></a>
-  <a href="https://instagram.com/ricardoterans" target="_blank"><img src="https://img.shields.io/badge/Instagram-ricardoterans-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram ricardoterans"/></a>
-  <a href="https://fb.com/ricardoterans" target="_blank"><img src="https://img.shields.io/badge/Facebook-ricardoterans-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook ricardoterans"/></a>
-  <a href="https://www.youtube.com/@ricardoterans" target="_blank"><img src="https://img.shields.io/badge/YouTube-ricardoterans-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube ricardoterans"/></a>
-  <a href="https://www.tiktok.com/@ricardoterans" target="_blank"><img src="https://img.shields.io/badge/TikTok-ricardoterans-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok ricardoterans"/></a>
+  <a href="https://x.com/ricardoteransanchez" target="_blank"><img src="https://img.shields.io/badge/X-ricardoteransanchez-000000?style=for-the-badge&logo=x&logoColor=white" alt="X ricardoteransanchez"/></a>
+  <a href="https://linkedin.com/in/ricardoteransanchez" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-ricardoteransanchez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn ricardoteransanchez"/></a>
+  <a href="https://instagram.com/ricardoteransanchez" target="_blank"><img src="https://img.shields.io/badge/Instagram-ricardoteransanchez-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram ricardoteransanchez"/></a>
+  <a href="https://fb.com/ricardoteransanchez" target="_blank"><img src="https://img.shields.io/badge/Facebook-ricardoteransanchez-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook ricardoteransanchez"/></a>
+  <a href="https://www.youtube.com/@ricardoteransanchez" target="_blank"><img src="https://img.shields.io/badge/YouTube-ricardoteransanchez-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube ricardoteransanchez"/></a>
+  <a href="https://www.tiktok.com/@ricardoteransanchez" target="_blank"><img src="https://img.shields.io/badge/TikTok-ricardoteransanchez-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok ricardoteransanchez"/></a>
 </p>
 
 ### Empresa — ricardoterannet
