@@ -1,36 +1,187 @@
-<h1 align="center">Hi 👋, We're - Hola somos RicardoTeran.Net</h1>
-<h3 align="center">We are a team of consultants, developers and professionals willing to help you - somos un equipo de consultores, desarrolladores y profesionales dispuestos a ayudarte</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ricardoterannet&label=Profile%20views&color=0e75b6&style=flat" alt="ricardoterannet" /> </p>
+# RicardoTeran.Net, C.A. · Odoo ERP Solutions
+### Consultoría, desarrollo e implementación Odoo — Community & Enterprise
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ricardorterans" alt="ricardoterannet" /></a> </p>
+**Automatiza tu negocio. Crece con confianza.**
 
-<p align="left"> <a href="https://twitter.com/ricardoterannet" target="blank"><img src="https://img.shields.io/twitter/follow/ricardoterannet?logo=twitter&style=for-the-badge" alt="ricardoterannet" /></a> </p>
+[![Sitio web](https://img.shields.io/badge/Sitio_web-ricardoteran.net-714B67?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.ricardoteran.net)
+[![FacilOdoo](https://img.shields.io/badge/FacilOdoo-facilodoo.com- purple?style=for-the-badge&logo=odoo&logoColor=white)](https://facilodoo.com)
+[![Email](https://img.shields.io/badge/Email-info@ricardoteran.net-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@ricardoteran.net)
+[![Ubicación](https://img.shields.io/badge/Ubicación-Venezuela-BC1142?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.ricardoteran.net)
+[![Odoo Partner](https://img.shields.io/badge/Odoo-Silver_Partner-714B67?style=for-the-badge&logo=odoo&logoColor=white)](https://www.odoo.com/es/partners)
 
-- 👨‍💻 All of my projects are available at [www.ricardoteran.net](www.ricardoteran.net)
+![Profile views](https://komarev.com/ghpvc/?username=ricardorteran&label=Profile%20views&color=714B67&style=flat)
+![Profile views org](https://komarev.com/ghpvc/?username=RicardoTeranNet&label=Org%20views&color=0e75b6&style=flat)
 
-- 📫 How to reach me **info@ricardoteran.net**
+</div>
 
-<h3 align="left">Connect with me:</h3>
+---
+
+## Sobre nosotros
+
+Somos un equipo de **consultores, desarrolladores y especialistas ERP** con sede en Venezuela. Ayudamos a empresas a implementar, personalizar y escalar **Odoo** con soluciones adaptadas a sus procesos.
+
+> *We are a team of consultants, developers and ERP professionals based in Venezuela. We help companies implement, customize and scale Odoo.*
+
+- Proyectos: [www.ricardoteran.net](https://www.ricardoteran.net)
+- Contacto: **info@ricardoteran.net**
+- WhatsApp: [+58 412 993 3321](https://wa.me/584129933321/?text=%C2%A1Hola%21+Te+escribo+desde+tu+perfil+de+GitHub)
+- Enlaces: [linktr.ee/ricardoterannet](https://linktr.ee/ricardoterannet)
+
+---
+
+## FacilOdoo — Hosting Odoo gestionado
+
+**[facilodoo.com](https://facilodoo.com)** — Tu Odoo listo, sin dolores de servidor. Un producto de RicardoTeran.Net.
+
+El cliente se registra, conecta su VPS por SSH y FacilOdoo instala Docker + Traefik, despliega instancias Odoo, gestiona dominios, backups, facturación y soporte, todo desde una consola web.
+
+| Capacidad | Detalle |
+|-----------|---------|
+| **Versiones** | Odoo 16, 17, 18 y 19 · Community y Enterprise |
+| **Deploy** | Postgres + Odoo + SSL + dominio en minutos · `*.facilodoo.com` o dominio propio |
+| **Regiones** | Sudamérica, USA, Europa |
+| **Ciclo de vida** | Crear, iniciar, detener, backup, restaurar, destruir, staging, laboratorio JupyterLab |
+| **Addons** | GitHub OAuth + webhooks, catálogo e instalación de módulos OCA |
+| **Backups** | S3, Drive, Dropbox, SFTP, MinIO |
+| **Facturación** | Starter / Growth / Scale · Stripe + PayPal + offline (transferencia / pago móvil) |
+| **Soporte** | Tickets + Odoo Helpdesk |
+| **Odi** | Asistente IA (Gemini, ChatGPT, DeepSeek, Claude, Groq y más) en español |
+
+**Stack:** Next.js 15 · React 19 · TypeScript · Tailwind CSS 4 · PostgreSQL 16 + Prisma · Redis + BullMQ · Docker + Traefik · MinIO/S3
+
+[![FacilOdoo](https://img.shields.io/badge/Probar_FacilOdoo-30_días_gratis-714B67?style=for-the-badge&logo=odoo&logoColor=white)](https://facilodoo.com/signup)
+[![Precios](https://img.shields.io/badge/Ver_precios-facilodoo.com/pricing-000000?style=for-the-badge&logo=stripe&logoColor=white)](https://facilodoo.com/pricing)
+[![Repo](https://img.shields.io/badge/GitHub-ricardoterannet/facilodoo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ricardoterannet/facilodoo)
+
+---
+
+## Qué hacemos en RicardoTeran.Net
+
+| Servicio | Descripción |
+|----------|-------------|
+| **Programación y personalización** | Módulos a medida, integraciones y automatizaciones |
+| **Implementación planificada** | Despliegue Odoo alineado a tus objetivos |
+| **Localización venezolana** | Fiscal, contable, POS, retenciones, IGTF, facturación digital |
+| **Capacitación** | Formación para usuarios, admins y equipos técnicos |
+| **Soporte 24/7** | Acompañamiento post-implementación |
+
+**Especialidades:** `l10n_ve` · Community y Enterprise · POS, Inventario, Contabilidad, Reportes fiscales · Impresoras fiscales y facturación digital · CI/CD y Docker.
+
+---
+
+## Stack tecnológico
+
 <p align="left">
-<a href="https://twitter.com/ricardoterannet" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ricardoterannet" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/ricardoterannet" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ricardoterannet" height="30" width="40" /></a>
-<a href="https://fb.com/ricardoterannet" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ricardoterannet" height="30" width="40" /></a>
-<a href="https://instagram.com/ricardoterannet" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ricardoterannet" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/ricardoterannet" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="ricardoterannet" height="30" width="40" /></a>
+  <img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+---
 
+## Medición GitHub
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/ricardoterannet"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="ricardoterannet" /></a></p><br><br>
+### ricardorteran (perfil personal)
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ricardorteran&show_icons=true&locale=es&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats ricardorteran" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=RicardoTeranNet&show_icons=true&locale=en&layout=compact" alt="ricardoterannet" /></p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ricardorteran&show_icons=true&locale=es&layout=compact&theme=dark&hide_border=true" alt="Top langs ricardorteran" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=RicardoTeranNet&show_icons=true&locale=en" alt="ricardoterannet" /></p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ricardorteran&locale=es&mode=daily&theme=dark&hide_border=true&border_radius=8" alt="Streak ricardorteran" />
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=RicardoTeranNet&" alt="ricardoterannet" /></p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ricardorteran&theme=github-compact&hide_border=true&area=true" alt="Activity graph ricardorteran" />
+</p>
 
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ricardorteran&theme=onedark&no-frame=true&margin-w=8" alt="Trophies ricardorteran" /></a>
+</p>
+
+### RicardoTeranS
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=RicardoTeranS&show_icons=true&locale=es&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats RicardoTeranS" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=RicardoTeranS&show_icons=true&locale=es&layout=compact&theme=dark&hide_border=true" alt="Top langs RicardoTeranS" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=RicardoTeranS&locale=es&mode=daily&theme=dark&hide_border=true&border_radius=8" alt="Streak RicardoTeranS" />
+</p>
+
+### RicardoTeranNet (organización)
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=RicardoTeranNet&show_icons=true&locale=es&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats RicardoTeranNet" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=RicardoTeranNet&show_icons=true&locale=es&layout=compact&theme=dark&hide_border=true" alt="Top langs RicardoTeranNet" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=RicardoTeranNet&theme=onedark&no-frame=true&margin-w=8" alt="Trophies RicardoTeranNet" /></a>
+</p>
+
+---
+
+## Redes — ricardoterans
+
+<p align="left">
+  <a href="https://github.com/RicardoTeranS" target="_blank"><img src="https://img.shields.io/badge/GitHub-RicardoTeranS-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub RicardoTeranS"/></a>
+  <a href="https://x.com/ricardoterans" target="_blank"><img src="https://img.shields.io/badge/X-ricardoterans-000000?style=for-the-badge&logo=x&logoColor=white" alt="X ricardoterans"/></a>
+  <a href="https://linkedin.com/in/ricardoterans" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-ricardoterans-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn ricardoterans"/></a>
+  <a href="https://instagram.com/ricardoterans" target="_blank"><img src="https://img.shields.io/badge/Instagram-ricardoterans-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram ricardoterans"/></a>
+  <a href="https://fb.com/ricardoterans" target="_blank"><img src="https://img.shields.io/badge/Facebook-ricardoterans-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook ricardoterans"/></a>
+  <a href="https://www.youtube.com/@ricardoterans" target="_blank"><img src="https://img.shields.io/badge/YouTube-ricardoterans-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube ricardoterans"/></a>
+  <a href="https://www.tiktok.com/@ricardoterans" target="_blank"><img src="https://img.shields.io/badge/TikTok-ricardoterans-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok ricardoterans"/></a>
+</p>
+
+### Empresa — ricardoterannet
+
+<p align="left">
+  <a href="https://github.com/ricardoterannet" target="_blank"><img src="https://img.shields.io/badge/GitHub-ricardoterannet-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub org"/></a>
+  <a href="https://x.com/ricardoterannet" target="_blank"><img src="https://img.shields.io/badge/X-ricardoterannet-000000?style=for-the-badge&logo=x&logoColor=white" alt="X org"/></a>
+  <a href="https://linkedin.com/in/ricardoterannet" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-ricardoterannet-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn org"/></a>
+  <a href="https://instagram.com/ricardoterannet" target="_blank"><img src="https://img.shields.io/badge/Instagram-ricardoterannet-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram org"/></a>
+  <a href="https://fb.com/ricardoterannet" target="_blank"><img src="https://img.shields.io/badge/Facebook-ricardoterannet-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook org"/></a>
+  <a href="https://www.youtube.com/c/ricardoterannet" target="_blank"><img src="https://img.shields.io/badge/YouTube-ricardoterannet-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube org"/></a>
+  <a href="https://linktr.ee/ricardoterannet" target="_blank"><img src="https://img.shields.io/badge/Linktree-ricardoterannet-43E55E?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree"/></a>
+</p>
+
+---
+
+## Contacto
+
+¿Tienes Odoo y necesitas ayuda? Servicio disponible 24/7.
+
+- **Web:** [ricardoteran.net](https://www.ricardoteran.net) · **FacilOdoo:** [facilodoo.com](https://facilodoo.com)
+- **Email:** [info@ricardoteran.net](mailto:info@ricardoteran.net)
+- **WhatsApp:** [+58 412 993 3321](https://wa.me/584129933321)
+- **Enlaces:** [linktr.ee/ricardoterannet](https://linktr.ee/ricardoterannet)
+
+---
+
+<div align="center">
+
+**RicardoTeran.Net, C.A.** · Odoo ERP Solutions · FacilOdoo
+
+*Automatiza tu negocio. Crece con confianza.*
+
+</div>
