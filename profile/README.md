@@ -16,7 +16,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ricardorteran&label=Profile%20views&color=714B67&style=flat" alt="Profile views"/>
-  <img src="https://komarev.com/ghpvc/?username=RicardoTeranNet&label=Org%20views&color=0e75b6&style=flat" alt="Org views"/>
+  <img src="https://komarev.com/ghpvc/?username=ricardoterannet&label=Org%20views&color=0e75b6&style=flat" alt="Org views"/>
 </p>
 
 </div>
@@ -133,15 +133,15 @@ El cliente se registra, conecta su VPS por SSH y FacilOdoo instala Docker + Trae
 ### RicardoTeranNet (organización)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RicardoTeranNet&show_icons=true&locale=es&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats RicardoTeranNet" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ricardoterannet&show_icons=true&locale=es&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats RicardoTeranNet" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=RicardoTeranNet&show_icons=true&locale=es&layout=compact&theme=dark&hide_border=true" alt="Top langs RicardoTeranNet" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ricardoterannet&show_icons=true&locale=es&layout=compact&theme=dark&hide_border=true" alt="Top langs RicardoTeranNet" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=RicardoTeranNet&theme=onedark&no-frame=true&margin-w=8" alt="Trophies RicardoTeranNet" /></a>
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ricardoterannet&theme=onedark&no-frame=true&margin-w=8" alt="Trophies RicardoTeranNet" /></a>
 </p>
 
 ---
