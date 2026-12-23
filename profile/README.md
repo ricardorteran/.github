@@ -94,54 +94,26 @@ El cliente se registra, conecta su VPS por SSH y FacilOdoo instala Docker + Trae
 
 ## Medición GitHub
 
+Infografías generadas con [**metrics**](https://github.com/ricardorteran/metrics) (plantilla *classic*, zona horaria Caracas, tema Odoo). Se actualizan automáticamente con [GitHub Actions](https://github.com/ricardorteran/.github/actions/workflows/metrics.yml).
+
+> **Configuración:** crea el secret `METRICS_TOKEN` en este repositorio (PAT sin scopes mínimos; añade `read:org` para la org y `repo` si quieres métricas de repos privados). El workflow usa tu fork [`ricardorteran/metrics@master`](https://github.com/ricardorteran/metrics).
+
 ### ricardorteran (perfil personal)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ricardorteran&show_icons=true&locale=es&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats ricardorteran" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ricardorteran&show_icons=true&locale=es&layout=compact&theme=dark&hide_border=true" alt="Top langs ricardorteran" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ricardorteran&locale=es&mode=daily&theme=dark&hide_border=true&border_radius=8" alt="Streak ricardorteran" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ricardorteran&theme=github-compact&hide_border=true&area=true" alt="Activity graph ricardorteran" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ricardorteran&theme=onedark&no-frame=true&margin-w=8" alt="Trophies ricardorteran" /></a>
+  <img src="/github-metrics-ricardorteran.svg" alt="GitHub metrics ricardorteran" width="100%"/>
 </p>
 
 ### RicardoTeranS
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RicardoTeranS&show_icons=true&locale=es&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats RicardoTeranS" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=RicardoTeranS&show_icons=true&locale=es&layout=compact&theme=dark&hide_border=true" alt="Top langs RicardoTeranS" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=RicardoTeranS&locale=es&mode=daily&theme=dark&hide_border=true&border_radius=8" alt="Streak RicardoTeranS" />
+  <img src="/github-metrics-ricardoterans.svg" alt="GitHub metrics RicardoTeranS" width="100%"/>
 </p>
 
 ### RicardoTeranNet (organización)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ricardoterannet&show_icons=true&locale=es&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats RicardoTeranNet" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ricardoterannet&show_icons=true&locale=es&layout=compact&theme=dark&hide_border=true" alt="Top langs RicardoTeranNet" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ricardoterannet&theme=onedark&no-frame=true&margin-w=8" alt="Trophies RicardoTeranNet" /></a>
+  <img src="/github-metrics-ricardoterannet.svg" alt="GitHub metrics RicardoTeranNet" width="100%"/>
 </p>
 
 ---

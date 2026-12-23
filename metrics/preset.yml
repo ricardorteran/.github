@@ -1,0 +1,26 @@
+schema: v1
+name: RicardoTeran Odoo
+description: Tema Odoo (#714B67) para métricas de perfil GitHub
+author: RicardoTeran.Net
+with:
+  config_timezone: America/Caracas
+  config_display: large
+  extras_css: |
+    .field svg {
+      fill: #714B67;
+    }
+    .field {
+      color: #5a3d52;
+    }
+    h1, h2, h3 {
+      color: #714B67 !important;
+    }
+  extras_js: |
+    for (const {a, b} of [
+      {a:"#216e39", b:"#3d2a38"},
+      {a:"#30a14e", b:"#5a3d52"},
+      {a:"#40c463", b:"#714B67"},
+      {a:"#9be9a8", b:"#9b6b91"},
+      {a:"#ebedf0", b:"#f0e6ee"},
+    ])
+    document.querySelectorAll(`svg g [fill="${a}"]`).forEach(node => node.setAttribute("fill", b))
