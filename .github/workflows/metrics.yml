@@ -6,7 +6,7 @@ on:
     branches: [main]
     paths:
       - .github/workflows/metrics.yml
-      - metrics/preset.yml
+      - metrics/**
       - profile/README.md
 jobs:
   github-metrics:
@@ -14,7 +14,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: ricardorteran
+      - name: ricardorteran — classic
         uses: ricardorteran/metrics@master
         with:
           token: ${{ secrets.METRICS_TOKEN }}
@@ -22,19 +22,17 @@ jobs:
           filename: github-metrics-ricardorteran.svg
           template: classic
           config_presets: metrics/preset.yml
-          base: header, activity, community, repositories, metadata
-          plugin_languages: yes
-          plugin_languages_threshold: 0%
-          plugin_languages_other: yes
-          plugin_languages_colors: github
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-          plugin_introduction: yes
-          plugin_followup: yes
           committer_branch: main
-      - name: RicardoTeranS
+      - name: ricardorteran — terminal
+        uses: ricardorteran/metrics@master
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: ricardorteran
+          filename: github-metrics-ricardorteran-terminal.svg
+          template: terminal
+          config_presets: metrics/preset-terminal.yml
+          committer_branch: main
+      - name: RicardoTeranS — classic
         uses: ricardorteran/metrics@master
         with:
           token: ${{ secrets.METRICS_TOKEN }}
@@ -42,19 +40,11 @@ jobs:
           filename: github-metrics-ricardoterans.svg
           template: classic
           config_presets: metrics/preset.yml
-          base: header, activity, community, repositories, metadata
-          plugin_languages: yes
-          plugin_languages_threshold: 0%
-          plugin_languages_other: yes
-          plugin_languages_colors: github
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-          plugin_introduction: yes
-          plugin_followup: yes
+          plugin_lines: no
+          plugin_notable: no
+          plugin_stars: no
           committer_branch: main
-      - name: ricardoterannet
+      - name: ricardoterannet — classic
         uses: ricardorteran/metrics@master
         with:
           token: ${{ secrets.METRICS_TOKEN }}
@@ -62,15 +52,14 @@ jobs:
           filename: github-metrics-ricardoterannet.svg
           template: classic
           config_presets: metrics/preset.yml
-          base: header, activity, community, repositories, metadata
-          plugin_languages: yes
-          plugin_languages_threshold: 0%
-          plugin_languages_other: yes
-          plugin_languages_colors: github
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-          plugin_introduction: yes
-          plugin_followup: yes
+          plugin_notable_from: organization
+          committer_branch: main
+      - name: ricardoterannet — terminal
+        uses: ricardorteran/metrics@master
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: ricardoterannet
+          filename: github-metrics-ricardoterannet-terminal.svg
+          template: terminal
+          config_presets: metrics/preset-terminal.yml
           committer_branch: main

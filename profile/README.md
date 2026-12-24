@@ -94,26 +94,51 @@ El cliente se registra, conecta su VPS por SSH y FacilOdoo instala Docker + Trae
 
 ## Medición GitHub
 
-Infografías generadas con [**metrics**](https://github.com/ricardorteran/metrics) (plantilla *classic*, zona horaria Caracas, tema Odoo). Se actualizan automáticamente con [GitHub Actions](https://github.com/ricardorteran/.github/actions/workflows/metrics.yml).
+Infografías con [**metrics**](https://github.com/ricardorteran/metrics) · preset [Odoo](https://github.com/ricardorteran/.github/blob/main/metrics/preset.yml) · [Actions diario](https://github.com/ricardorteran/.github/actions/workflows/metrics.yml)
 
-> **Configuración:** crea el secret `METRICS_TOKEN` en este repositorio (PAT sin scopes mínimos; añade `read:org` para la org y `repo` si quieres métricas de repos privados). El workflow usa tu fork [`ricardorteran/metrics@master`](https://github.com/ricardorteran/metrics).
+Secret requerido: **`METRICS_TOKEN`** (`read:org` para `ricardoterannet`; `repo` + `read:user` si incluyes repos privados y líneas de código).
 
 ### ricardorteran (perfil personal)
 
 <p align="center">
-  <img src="/github-metrics-ricardorteran.svg" alt="GitHub metrics ricardorteran" width="100%"/>
+  <img src="/github-metrics-ricardorteran.svg" alt="GitHub metrics ricardorteran" width="100%"
+    onerror="this.onerror=null;this.src='https://img.shields.io/badge/ricardorteran-ejecuta_workflow_Metrics-714B67?style=for-the-badge&logo=github';"/>
+</p>
+
+<p align="center">
+  <sub>Vista previa (sin tema Odoo): <a href="https://metrics.lecoq.io/embed?user=ricardorteran&template=classic&base=header,activity,community,repositories,metadata&plugin.introduction=1&plugin.followup=1&plugin.habits=1&plugin.isocalendar=1&plugin.languages=1&config.timezone=America%2FCaracas&config.display=columns">metrics.lecoq.io</a></sub>
+</p>
+
+<p align="center">
+  <img src="/github-metrics-ricardorteran-terminal.svg" alt="GitHub metrics terminal ricardorteran" width="650"
+    onerror="this.onerror=null;this.src='https://img.shields.io/badge/terminal-pendiente-5a3d52?style=flat-square&logo=gnubash';"/>
 </p>
 
 ### RicardoTeranS
 
 <p align="center">
-  <img src="/github-metrics-ricardoterans.svg" alt="GitHub metrics RicardoTeranS" width="100%"/>
+  <img src="/github-metrics-ricardoterans.svg" alt="GitHub metrics RicardoTeranS" width="100%"
+    onerror="this.onerror=null;this.src='https://img.shields.io/badge/RicardoTeranS-ejecuta_workflow_Metrics-714B67?style=for-the-badge&logo=github';"/>
+</p>
+
+<p align="center">
+  <sub><a href="https://metrics.lecoq.io/embed?user=RicardoTeranS&template=classic&base=header,activity,community,repositories,metadata&plugin.introduction=1&plugin.followup=1&plugin.habits=1&plugin.isocalendar=1&plugin.languages=1&config.timezone=America%2FCaracas">Vista previa en metrics.lecoq.io</a></sub>
 </p>
 
 ### RicardoTeranNet (organización)
 
 <p align="center">
-  <img src="/github-metrics-ricardoterannet.svg" alt="GitHub metrics RicardoTeranNet" width="100%"/>
+  <img src="/github-metrics-ricardoterannet.svg" alt="GitHub metrics RicardoTeranNet" width="100%"
+    onerror="this.onerror=null;this.src='https://img.shields.io/badge/ricardoterannet-ejecuta_workflow_Metrics-714B67?style=for-the-badge&logo=github';"/>
+</p>
+
+<p align="center">
+  <sub><a href="https://metrics.lecoq.io/embed?user=ricardoterannet&template=classic&base=header,activity,community,repositories,metadata&plugin.introduction=1&plugin.followup=1&plugin.habits=1&plugin.isocalendar=1&plugin.languages=1&config.timezone=America%2FCaracas&config.display=columns">Vista previa en metrics.lecoq.io</a></sub>
+</p>
+
+<p align="center">
+  <img src="/github-metrics-ricardoterannet-terminal.svg" alt="GitHub metrics terminal RicardoTeranNet" width="650"
+    onerror="this.onerror=null;this.src='https://img.shields.io/badge/org_terminal-pendiente-5a3d52?style=flat-square&logo=gnubash';"/>
 </p>
 
 ---

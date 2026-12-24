@@ -1,0 +1,30 @@
+schema: v1
+name: RicardoTeran Odoo Terminal
+description: Resumen estilo terminal con tema Odoo
+author: RicardoTeran.Net
+with:
+  config_timezone: America/Caracas
+  base: header, metadata
+  plugin_languages: yes
+  plugin_languages_threshold: 0%
+  plugin_languages_limit: 6
+  plugin_lines: yes
+  plugin_lines_sections: base
+  plugin_isocalendar: yes
+  plugin_isocalendar_duration: half-year
+  extras_css: |
+    body {
+      background: #1a1418 !important;
+    }
+    .term, .terminals {
+      background: #1a1418 !important;
+    }
+    .term .wrapper, .terminals .wrapper {
+      color: #e8dce6;
+    }
+    .term .wrapper a, .terminals .wrapper a {
+      color: #9b6b91;
+    }
+    .term .wrapper .highlight, .terminals .wrapper .highlight {
+      color: #714B67;
+    }
